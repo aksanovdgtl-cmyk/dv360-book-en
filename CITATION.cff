@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "DV360: The Ultimate Guide to Display & Video 360 (Free Edition)"
+abstract: "A practical guide to Google Display & Video 360 (DV360). Free edition: 107 pages, 19 chapters, 2 appendices."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital"
+version: "1.0"
+doi: 10.5281/zenodo.25080425
+date-released: 2026-12-11
+url: "https://aksanov.digital/en/books/dv360"
+repository-code: "https://github.com/aksanovdgtl-cmyk/dv360-book-en"
+keywords:
+  - DV360
+  - Display & Video 360
+  - programmatic advertising
+  - Google Marketing Platform
+  - media buying
+preferred-citation:
+  type: book
+  title: "DV360: The Ultimate Guide to Display & Video 360 (Free Edition)"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  doi: 10.5281/zenodo.25080425
+  edition: "1.0"
+  languages:
+    - en
+  publisher:
+    name: "Marat Aksanov"
+  url: "https://aksanov.digital/en/books/dv360"
