@@ -14,6 +14,18 @@ Author: [Marat Aksanov](https://aksanov.digital/en/books/dv360) ([ORCID 0009-000
 - Files: [latest release](https://github.com/aksanovdgtl-cmyk/dv360-book-en/releases/latest) (PDF and EPUB)
 - Zenodo: [doi.org/10.5281/zenodo.25080425](https://doi.org/10.5281/zenodo.25080425) (PDF)
 
+## Other languages
+
+Free editions in five more languages, 19 chapters each. No registration, no form.
+
+| Language | Title | Pages | Files |
+|---|---|---|---|
+| Español | [La guía definitiva de Display & Video 360](https://aksanov.digital/en/books/dv360-es) | 52 | [PDF](editions/dv360-book-es-free-v1.0.pdf), [EPUB](editions/dv360-book-es-free-v1.0.epub) |
+| Português | [O guia definitivo do Display & Video 360](https://aksanov.digital/en/books/dv360-pt) | 56 | [PDF](editions/dv360-book-pt-free-v1.0.pdf), [EPUB](editions/dv360-book-pt-free-v1.0.epub) |
+| Français | [Le guide complet de Display & Video 360](https://aksanov.digital/en/books/dv360-fr) | 58 | [PDF](editions/dv360-book-fr-free-v1.0.pdf), [EPUB](editions/dv360-book-fr-free-v1.0.epub) |
+| Deutsch | [Das umfassende Handbuch zu Display & Video 360](https://aksanov.digital/en/books/dv360-de) | 63 | [PDF](editions/dv360-book-de-free-v1.0.pdf), [EPUB](editions/dv360-book-de-free-v1.0.epub) |
+| Italiano | [La guida definitiva a Display & Video 360](https://aksanov.digital/en/books/dv360-it) | 60 | [PDF](editions/dv360-book-it-free-v1.0.pdf), [EPUB](editions/dv360-book-it-free-v1.0.epub) |
+
 ## Free and full editions
 
 Both editions have the same nineteen chapters. The free one is shorter: how each part of the platform works, the core setup steps, the most common mistakes and a checklist per chapter. The full edition adds practice from the author's own campaigns, step-by-step sections with screenshots, troubleshooting for hard cases and templates. The full edition is coming soon.
