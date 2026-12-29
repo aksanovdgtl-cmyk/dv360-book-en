@@ -20,11 +20,11 @@ Free editions in five more languages, 19 chapters each. No registration, no form
 
 | Language | Title | Pages | Files |
 |---|---|---|---|
-| Español | [La guía definitiva de Display & Video 360](https://aksanov.digital/en/books/dv360-es) | 52 | [PDF](editions/dv360-book-es-free-v1.0.pdf), [EPUB](editions/dv360-book-es-free-v1.0.epub) |
-| Português | [O guia definitivo do Display & Video 360](https://aksanov.digital/en/books/dv360-pt) | 56 | [PDF](editions/dv360-book-pt-free-v1.0.pdf), [EPUB](editions/dv360-book-pt-free-v1.0.epub) |
-| Français | [Le guide complet de Display & Video 360](https://aksanov.digital/en/books/dv360-fr) | 58 | [PDF](editions/dv360-book-fr-free-v1.0.pdf), [EPUB](editions/dv360-book-fr-free-v1.0.epub) |
-| Deutsch | [Das umfassende Handbuch zu Display & Video 360](https://aksanov.digital/en/books/dv360-de) | 63 | [PDF](editions/dv360-book-de-free-v1.0.pdf), [EPUB](editions/dv360-book-de-free-v1.0.epub) |
-| Italiano | [La guida definitiva a Display & Video 360](https://aksanov.digital/en/books/dv360-it) | 60 | [PDF](editions/dv360-book-it-free-v1.0.pdf), [EPUB](editions/dv360-book-it-free-v1.0.epub) |
+| Español | [La guía definitiva de Display & Video 360](https://aksanov.digital/en/books/dv360-es) | 52 | [PDF](editions/dv360-book-es-free-v1.0.pdf), [EPUB](editions/dv360-book-es-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746377) |
+| Português | [O guia definitivo do Display & Video 360](https://aksanov.digital/en/books/dv360-pt) | 56 | [PDF](editions/dv360-book-pt-free-v1.0.pdf), [EPUB](editions/dv360-book-pt-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746382) |
+| Français | [Le guide complet de Display & Video 360](https://aksanov.digital/en/books/dv360-fr) | 58 | [PDF](editions/dv360-book-fr-free-v1.0.pdf), [EPUB](editions/dv360-book-fr-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746384) |
+| Deutsch | [Das umfassende Handbuch zu Display & Video 360](https://aksanov.digital/en/books/dv360-de) | 63 | [PDF](editions/dv360-book-de-free-v1.0.pdf), [EPUB](editions/dv360-book-de-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746386) |
+| Italiano | [La guida definitiva a Display & Video 360](https://aksanov.digital/en/books/dv360-it) | 60 | [PDF](editions/dv360-book-it-free-v1.0.pdf), [EPUB](editions/dv360-book-it-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746388) |
 
 ## Free and full editions
 
