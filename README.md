@@ -16,7 +16,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/books/dv360) ([ORCID 0009-000
 
 ## Other languages
 
-Free editions in five more languages, 19 chapters each. No registration, no form.
+Free editions in ten more languages, 19 chapters each. No registration, no form.
 
 | Language | Title | Pages | Files |
 |---|---|---|---|
@@ -25,6 +25,11 @@ Free editions in five more languages, 19 chapters each. No registration, no form
 | Français | [Le guide complet de Display & Video 360](https://aksanov.digital/en/books/dv360-fr) | 58 | [PDF](editions/dv360-book-fr-free-v1.0.pdf), [EPUB](editions/dv360-book-fr-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746384) |
 | Deutsch | [Das umfassende Handbuch zu Display & Video 360](https://aksanov.digital/en/books/dv360-de) | 63 | [PDF](editions/dv360-book-de-free-v1.0.pdf), [EPUB](editions/dv360-book-de-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746386) |
 | Italiano | [La guida definitiva a Display & Video 360](https://aksanov.digital/en/books/dv360-it) | 60 | [PDF](editions/dv360-book-it-free-v1.0.pdf), [EPUB](editions/dv360-book-it-free-v1.0.epub), [Zenodo](https://doi.org/10.5281/zenodo.25746388) |
+| 日本語 | [Display & Video 360 実践ガイド](https://aksanov.digital/en/books/dv360-ja) | 68 | [PDF](editions/dv360-book-ja-free-v1.0.pdf), [EPUB](editions/dv360-book-ja-free-v1.0.epub) |
+| 繁體中文 | [Display & Video 360 實戰指南](https://aksanov.digital/en/books/dv360-zh-tw) | 61 | [PDF](editions/dv360-book-zh-tw-free-v1.0.pdf), [EPUB](editions/dv360-book-zh-tw-free-v1.0.epub) |
+| Polski | [Praktyczny przewodnik po Display & Video 360](https://aksanov.digital/en/books/dv360-pl) | 63 | [PDF](editions/dv360-book-pl-free-v1.0.pdf), [EPUB](editions/dv360-book-pl-free-v1.0.epub) |
+| 한국어 | [Display & Video 360 실무 가이드](https://aksanov.digital/en/books/dv360-ko) | 62 | [PDF](editions/dv360-book-ko-free-v1.0.pdf), [EPUB](editions/dv360-book-ko-free-v1.0.epub) |
+| Türkçe | [Uygulamalı Display & Video 360 Rehberi](https://aksanov.digital/en/books/dv360-tr) | 58 | [PDF](editions/dv360-book-tr-free-v1.0.pdf), [EPUB](editions/dv360-book-tr-free-v1.0.epub) |
 
 ## Free and full editions
 
