@@ -16,7 +16,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/books/dv360) ([ORCID 0009-000
 
 ## Other languages
 
-Free editions in ten more languages, 19 chapters each. No registration, no form.
+Free editions in eleven more languages, 19 chapters each. No registration, no form.
 
 | Language | Title | Pages | Files |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Free editions in ten more languages, 19 chapters each. No registration, no form.
 | Polski | [Praktyczny przewodnik po Display & Video 360](https://aksanov.digital/en/books/dv360-pl) | 63 | [PDF](editions/dv360-book-pl-free-v1.0.pdf), [EPUB](editions/dv360-book-pl-free-v1.0.epub) |
 | 한국어 | [Display & Video 360 실무 가이드](https://aksanov.digital/en/books/dv360-ko) | 62 | [PDF](editions/dv360-book-ko-free-v1.0.pdf), [EPUB](editions/dv360-book-ko-free-v1.0.epub) |
 | Türkçe | [Uygulamalı Display & Video 360 Rehberi](https://aksanov.digital/en/books/dv360-tr) | 58 | [PDF](editions/dv360-book-tr-free-v1.0.pdf), [EPUB](editions/dv360-book-tr-free-v1.0.epub) |
+| Українська (full edition) | [DV360 2027: Практичний посібник з Display & Video 360](https://aksanov.digital/uk/books/dv360) | 274 | [PDF](editions/dv360-book-uk-v1.0.pdf), [EPUB](editions/dv360-book-uk-v1.0.epub) |
 
 ## Free and full editions
 
